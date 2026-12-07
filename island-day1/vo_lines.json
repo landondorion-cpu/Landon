@@ -1,0 +1,322 @@
+[
+ {
+  "n": 0,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 0.0,
+  "end": 0.688,
+  "text": "Pick wrong..."
+ },
+ {
+  "n": 1,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 1.338,
+  "end": 2.919,
+  "text": "and you're out of water by day three."
+ },
+ {
+  "n": 2,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 3.419,
+  "end": 5.301,
+  "text": "You just washed up on a tiny island."
+ },
+ {
+  "n": 3,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 5.601,
+  "end": 6.312,
+  "text": "No boat."
+ },
+ {
+  "n": 4,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 6.612,
+  "end": 7.36,
+  "text": "No people."
+ },
+ {
+  "n": 5,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 7.66,
+  "end": 8.404,
+  "text": "Just you..."
+ },
+ {
+  "n": 6,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 9.054,
+  "end": 9.969,
+  "text": "and your backpack."
+ },
+ {
+  "n": 7,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 10.469,
+  "end": 11.613,
+  "text": "Three things inside."
+ },
+ {
+  "n": 8,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 11.913,
+  "end": 13.993,
+  "text": "And number three is the one that saves you."
+ },
+ {
+  "n": 9,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 14.493,
+  "end": 15.189,
+  "text": "Number one."
+ },
+ {
+  "n": 10,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 15.489,
+  "end": 16.162,
+  "text": "Your phone."
+ },
+ {
+  "n": 11,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 16.462,
+  "end": 17.223,
+  "text": "Two percent."
+ },
+ {
+  "n": 12,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 17.523,
+  "end": 18.307,
+  "text": "No signal."
+ },
+ {
+  "n": 13,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 18.807,
+  "end": 19.544,
+  "text": "Number two."
+ },
+ {
+  "n": 14,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 19.844,
+  "end": 20.86,
+  "text": "A granola bar."
+ },
+ {
+  "n": 15,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 21.16,
+  "end": 21.745,
+  "text": "Nice..."
+ },
+ {
+  "n": 16,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 22.395,
+  "end": 23.883,
+  "text": "but food isn't the problem."
+ },
+ {
+  "n": 17,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 24.383,
+  "end": 25.105,
+  "text": "Water is."
+ },
+ {
+  "n": 18,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 25.405,
+  "end": 27.074,
+  "text": "You've got about three days without it."
+ },
+ {
+  "n": 19,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 27.374,
+  "end": 28.174,
+  "text": "And the ocean?"
+ },
+ {
+  "n": 20,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 28.474,
+  "end": 30.407,
+  "text": "Drinking it dries you out even faster."
+ },
+ {
+  "n": 21,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 30.907,
+  "end": 31.761,
+  "text": "Then you spot it."
+ },
+ {
+  "n": 22,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 32.061,
+  "end": 32.851,
+  "text": "A coconut."
+ },
+ {
+  "n": 23,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 33.351,
+  "end": 34.019,
+  "text": "Your plan?"
+ },
+ {
+  "n": 24,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 34.319,
+  "end": 34.909,
+  "text": "Crack it."
+ },
+ {
+  "n": 25,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 35.209,
+  "end": 36.69,
+  "text": "Pour it into item three..."
+ },
+ {
+  "n": 26,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 37.34,
+  "end": 38.337,
+  "text": "an empty bottle."
+ },
+ {
+  "n": 27,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 38.636,
+  "end": 39.625,
+  "text": "Save it for later."
+ },
+ {
+  "n": 28,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 40.125,
+  "end": 40.833,
+  "text": "Except..."
+ },
+ {
+  "n": 29,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 41.483,
+  "end": 44.665,
+  "text": "opened coconut water in the heat can go bad in hours."
+ },
+ {
+  "n": 30,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 44.965,
+  "end": 45.501,
+  "text": "Sour."
+ },
+ {
+  "n": 31,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 45.801,
+  "end": 46.356,
+  "text": "Fizzy."
+ },
+ {
+  "n": 32,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 46.856,
+  "end": 49.217,
+  "text": "The coconut was already the perfect bottle."
+ },
+ {
+  "n": 33,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 49.517,
+  "end": 50.28,
+  "text": "Sealed shut."
+ },
+ {
+  "n": 34,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 50.58,
+  "end": 51.704,
+  "text": "So the empty bottle?"
+ },
+ {
+  "n": 35,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 52.004,
+  "end": 53.409,
+  "text": "Set it out to catch rain."
+ },
+ {
+  "n": 36,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 53.909,
+  "end": 55.193,
+  "text": "The sun is going down."
+ },
+ {
+  "n": 37,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 55.493,
+  "end": 56.724,
+  "text": "Your throat is burning."
+ },
+ {
+  "n": 38,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 57.224,
+  "end": 58.84,
+  "text": "Drink the coconut water now..."
+ },
+ {
+  "n": 39,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 59.49,
+  "end": 60.591,
+  "text": "or save it for later?"
+ }
+]

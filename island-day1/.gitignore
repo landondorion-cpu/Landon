@@ -1,0 +1,7 @@
+node_modules/
+parts/
+voice_parts/
+.sfxcache/
+*.mp4
+audio.wav
+vo.wav
